@@ -1,4 +1,4 @@
-# valentine
-a letter for asking your valentine ,but they cant reject.
+# friends
+a letter for asking you to became freinds ,but they cant reject.
 <br>
 my name is md rashid jamal.
